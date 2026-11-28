@@ -1,0 +1,35 @@
+#EXTM3U
+# 广东地方台补充列表（独立订阅，不走 Guovin 生成）
+# 用法：电视/播放器里除了主订阅 https://zeuc0.github.io/iptv-api/result.m3u，再加这一条：
+# https://raw.githubusercontent.com/zeuc0/iptv-api/master/guangdong-local.m3u
+# 说明：汕头/佛山/江门这几条是 freetv.fun 的 .ctv 流（2026-11-28 在作者全量结果和 lilei 列表里均在列），
+# Guovin 测速认不出 .ctv 所以主列表里一直出不来，改放这里直供，电视上直接试。
+# 揭阳/潮州这几条是 2024 年的老源（组播代理 / sobeylive），云端已测不到，不保证能播，电视上试一下，能播就留、不能播就删。
+#EXTINF:-1 tvg-name="汕头综合" group-title="☘️广东地方台",汕头综合
+https://stream1.freetv.fun/shan-tou-zong-he-5.ctv
+#EXTINF:-1 tvg-name="汕头综合" group-title="☘️广东地方台",汕头综合
+https://stream1.freetv.fun/shan-tou-zong-he-9.ctv
+#EXTINF:-1 tvg-name="汕头综合" group-title="☘️广东地方台",汕头综合
+https://stream1.freetv.fun/shan-tou-zong-he-3.ctv
+#EXTINF:-1 tvg-name="汕头经济" group-title="☘️广东地方台",汕头经济
+https://stream1.freetv.fun/shan-tou-jing-ji-1.ctv
+#EXTINF:-1 tvg-name="汕头经济" group-title="☘️广东地方台",汕头经济
+https://stream1.freetv.fun/shan-tou-jing-ji-6.ctv
+#EXTINF:-1 tvg-name="汕头经济" group-title="☘️广东地方台",汕头经济
+https://stream1.freetv.fun/shan-tou-jing-ji-3.ctv
+#EXTINF:-1 tvg-name="佛山综合" group-title="☘️广东地方台",佛山综合
+https://stream1.freetv.fun/fo-shan-zong-he-7.ctv
+#EXTINF:-1 tvg-name="佛山综合" group-title="☘️广东地方台",佛山综合
+https://stream1.freetv.fun/fo-shan-zong-he-9.ctv
+#EXTINF:-1 tvg-name="江门综合" group-title="☘️广东地方台",江门综合
+https://stream1.freetv.fun/jiang-men-zong-he-2.ctv
+#EXTINF:-1 tvg-name="江门综合" group-title="☘️广东地方台",江门综合
+https://stream1.freetv.fun/jiang-men-zong-he-7.ctv
+#EXTINF:-1 tvg-name="揭阳综合" group-title="☘️广东地方台（待测，老源）",揭阳综合
+http://113.67.164.93:8889/udp/239.77.0.229:5146
+#EXTINF:-1 tvg-name="揭阳生活" group-title="☘️广东地方台（待测，老源）",揭阳生活
+http://113.67.164.93:8889/udp/239.77.0.251:5146
+#EXTINF:-1 tvg-name="潮州综合" group-title="☘️广东地方台（待测，老源）",潮州综合
+http://time-vod-qhlive.sobeylive.com/czbtv2019/czzhpd.m3u8
+#EXTINF:-1 tvg-name="潮州民生" group-title="☘️广东地方台（待测，老源）",潮州民生
+http://time-vod-qhlive.sobeylive.com/czbtv2019/czggpd.m3u8

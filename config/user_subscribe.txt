@@ -1,0 +1,7 @@
+# 订阅源列表，每行一个，程序会从这里面找上面模板里的台
+# 1. zbds 每 6 小时自动扫描的 IPv4 全量源
+https://live.zbds.top/tv/iptv4.m3u
+# 2. 每天重建的央视卫视去重版
+https://raw.githubusercontent.com/lilei6900s/iptv/main/iptv.m3u
+# 3. 咪咕为主的集合源
+https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u

@@ -1,0 +1,14 @@
+# 本地直供源：格式 频道名称,接口地址
+# 这些是 freetv.fun 的 .ctv 直播流，Guovin 的订阅源里有它们，但测速常因不是 m3u8 被丢掉
+# 改走 local.txt 直供，测速不过也尽量保留；每台给 2-3 条备份
+# 来源：Guovin 作者全量结果 gd/output/result.m3u、lilei6900s/iptv（2026-11-28 核对，均在列）
+汕头综合,https://stream1.freetv.fun/shan-tou-zong-he-5.ctv
+汕头综合,https://stream1.freetv.fun/shan-tou-zong-he-9.ctv
+汕头综合,https://stream1.freetv.fun/shan-tou-zong-he-3.ctv
+汕头经济,https://stream1.freetv.fun/shan-tou-jing-ji-1.ctv
+汕头经济,https://stream1.freetv.fun/shan-tou-jing-ji-6.ctv
+汕头经济,https://stream1.freetv.fun/shan-tou-jing-ji-3.ctv
+佛山综合,https://stream1.freetv.fun/fo-shan-zong-he-7.ctv
+佛山综合,https://stream1.freetv.fun/fo-shan-zong-he-9.ctv
+江门综合,https://stream1.freetv.fun/jiang-men-zong-he-2.ctv
+江门综合,https://stream1.freetv.fun/jiang-men-zong-he-7.ctv

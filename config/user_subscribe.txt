@@ -1,7 +1,12 @@
 # 订阅源列表，每行一个，程序会从这里面找上面模板里的台
-# 1. zbds 每 6 小时自动扫描的 IPv4 全量源
+# v2 新增作者全量结果和 suxuang，专门补广东地方台
+# 1. 作者 Guovin 全量结果（1619 条，含汕头、佛山、广东体育等）
+https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u
+# 2. zbds 每 6 小时自动扫描的 IPv4 全量源
 https://live.zbds.top/tv/iptv4.m3u
-# 2. 每天重建的央视卫视去重版
+# 3. suxuang 典藏版，广东台标和地方台较全
+https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u
+# 4. 每天重建的央视卫视去重版
 https://raw.githubusercontent.com/lilei6900s/iptv/main/iptv.m3u
-# 3. 咪咕为主的集合源
+# 5. 咪咕为主的集合源
 https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u

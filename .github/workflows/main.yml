@@ -96,6 +96,9 @@ jobs:
           echo "pages_base_url=$pages_base_url" >> "$GITHUB_OUTPUT"
           IPTV_API_ARTIFACT_BASE_URL="$pages_base_url" pipenv run dev
 
+      - name: Dedup results by category (CCTV/satellite keep 1, local keep 2)
+        run: python3 scripts/dedup_results.py
+
       - name: Create release metadata
         id: release
         run: |

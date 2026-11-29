@@ -60,7 +60,7 @@ CETV-4
 广东综艺
 广东少儿
 嘉佳卡通
-岭南戏曲
+岭南戏曲,http://113.64.146.48:1688/hls/2/index.m3u8$!
 广东公共
 广州综合
 广州新闻
@@ -76,7 +76,7 @@ CETV-4
 汕头综合,http://xhyx.gz.cn:1698/hls/59/index.m3u8$!
 汕头综合,https://stream1.freetv.fun/shan-tou-zong-he-5.ctv$!
 汕头经济,https://stream1.freetv.fun/shan-tou-jing-ji-1.ctv$!
-汕头经济生活,https://stream1.freetv.fun/shan-tou-jing-ji-1.ctv$!
+汕头经济生活,http://xhyx.gz.cn:1698/hls/60/index.m3u8$!
 汕头文旅
 茂名综合
 茂名文化生活
@@ -103,9 +103,10 @@ CETV-4
 梅州2
 汕尾新闻综合,https://iswtv.swrtv.com/live/xwzhpd.m3u8$!
 汕尾文化生活,http://xhyx.gz.cn:1698/hls/61/index.m3u8$!
-潮州综合
-潮州民生
+潮州综合,http://113.64.146.48:1688/hls/3/index.m3u8$!
+潮州民生,http://113.64.146.48:1688/hls/4/index.m3u8$!
 潮州公共
-揭阳综合
+揭阳综合,http://113.64.146.48:1688/hls/1/index.m3u8$!
+揭阳综合,https://chaozhou.hao5764.workers.dev/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&down=1$!
 揭阳生活
 揭阳公共
